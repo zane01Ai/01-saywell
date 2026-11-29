@@ -8,13 +8,11 @@ description_en: "Skill for natural, human-sounding Chinese writing. Removes comm
 examples_zh:
   - "把这段话里的 AI 味去掉，像真人在工作群里说话，保留数字和条件，只给成稿。【原文】……"
   - "把这条改成 X 上能发的短评，观点直接点，别端着，别硬凑金句。"
-  - "帮我回这句话：“项目又推迟了，白熬了两周。”对方是熟同事，我就想接一句表示懂他的烦，别给建议。"
-  - "根据这份材料写一段工具介绍，150字以内，说人话，只给正文。【材料】……"
   - "按我下面这几段平时发过的文字的口气，帮我改这段草稿。"
 examples_en:
-  - "Remove the AI tone from this work message so it sounds like a real person in a team chat. Keep all numbers and conditions, output text only."
-  - "Help me reply: 'The project got delayed again, two weeks wasted.' Close coworker, just show I get it, no advice."
-  - "Write a 150-character tool introduction from this material in plain, natural Chinese. Body text only."
+  - "Remove the AI tone so it sounds like a real person in a team chat. Keep all numbers and conditions, output text only."
+  - "Turn this into a post for X. Make the point direct, no posturing, no forced punchlines."
+  - "Match the tone of my past posts pasted below and revise this draft accordingly."
 version: "0.1.0"
 author: "章零一"
 license: Apache-2.0

@@ -47,6 +47,15 @@ def check(root):
     if missing_wb:
         notes.append(f"WorkBuddy 市场必填项缺失: {', '.join(missing_wb)}")
 
+    # WorkBuddy 限制：examples 各最多 3 条且中英数量一致
+    zh, en = fm.get("examples_zh") or [], fm.get("examples_en") or []
+    if len(zh) > 3:
+        problems.append(f"examples_zh 最多 3 条，当前 {len(zh)} 条")
+    if len(en) > 3:
+        problems.append(f"examples_en 最多 3 条，当前 {len(en)} 条")
+    if len(zh) != len(en):
+        problems.append(f"examples_zh/en 数量须一致：当前中文 {len(zh)} 条、英文 {len(en)} 条")
+
     # 引用的 references 是否存在
     for ref in re.findall(r"\]\((references/[^)#]+)", text):
         if not (root / ref).exists():
