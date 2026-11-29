@@ -1,4 +1,4 @@
 interface:
   display_name: "01.好好说话"
-  short_description: "让中文表达自然、具体，支持直接写作与改稿，同时保留事实、条件和语气"
-  default_prompt: "请用 $01-saywell 按我的任务写作或润色中文，表达自然具体，保留事实、条件和合适的语气。"
+  short_description: "去掉常见 AI 味、让中文更像活人说话，支持个人声音校准、聊天代写、改稿与短评，严格保真"
+  default_prompt: "请用 $01-saywell 帮我写或改这段中文，去掉常见 AI 味，像真人在对应场景里开口说话，同时守住事实、数字、条件和原本的语气。"
